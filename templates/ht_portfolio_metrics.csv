@@ -1,0 +1,12 @@
+company_name,geo,stage,deal_type,investment_date,valuation_at_entry,latest_valuation,moic,section,notes
+Assembly,US,Pre-Seed,SAFE,Nov 2022,"$1.8M","$25M",14.0x,PRE-FUND,"SAFE converted into equity"
+Olive,US,Pre-Seed,SAFE,Jan 2023,"$10M","$25M",2.5x,PRE-FUND,
+InsureTax,Israel,Seed,Equity,Jun 2024,"$6.5M","$6.5M",1.0x,PRE-FUND,
+Muvan,Israel,Seed+,Equity,Nov 2024,"$18.8M","$24.5M",1.3x,PRE-FUND,"FKA Amplifair"
+Company5,Israel,Seed+,Equity,Dec 2024,"$12M","$20M",1.7x,PRE-FUND,
+Company6,Israel,Pre-Seed,Equity,Feb 2025,"$8.5M","$8.5M",1.0x,PRE-FUND,
+Klary,Israel,Seed,Equity,Mar 2025,"$6.7M","$6.7M",1.0x,FUND I,
+Adentris,US,Pre-Seed,SAFE,Apr 2025,"$10M","$30M",3.0x,FUND I,"FKA KoalaOps"
+Company9,Israel,Secondary,Equity,Aug 2025,"$8.7M","$30M",3.5x,FUND I,
+Company10,Israel,SAFE,SAFE,Sep 2025,"$18M","$45M",2.5x,FUND I,
+Company11,Israel,Seed,Equity,Sep 2025,"$27M","$27M",1.0x,FUND I,
