@@ -97,14 +97,23 @@ def command_audit(args: argparse.Namespace) -> int:
     if not deck_path.exists():
         print(f"Deck not found: {deck_path}")
         return 1
+
+    # Smart detection (overlaps, overflow, alignment clusters, spacing)
+    from slide_doctor.detector import Detector
+    detector = Detector(args.deck)
+    detector.detect_all()
+    print(detector.summary())
+
+    # Also run legacy formatter audit for font/image checks
     formatter = Formatter(args.deck)
-    issues = formatter.audit()
-    if issues:
-        print("Formatting issues detected:")
-        for issue in issues:
-            print(f"- {issue}")
-    else:
-        print("No issues detected.")
+    font_issues = formatter.audit()
+    if font_issues:
+        print(f"\nFont/image fixes ({len(font_issues)} items):")
+        for issue in font_issues[:10]:
+            print(f"  - {issue}")
+        if len(font_issues) > 10:
+            print(f"  ... and {len(font_issues) - 10} more")
+
     return 0
 
 
