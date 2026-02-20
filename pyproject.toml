@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "slide-doctor"
+version = "0.1.0"
+description = "Automated pitch deck formatter and updater for VC portfolio narratives."
+authors = [
+  { name = "Slide Doctor Team" }
+]
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+  "python-pptx>=0.6.21",
+  "Pillow>=9.5.0"
+]
+
+[project.scripts]
+slide-doctor = "slide_doctor.cli:main"

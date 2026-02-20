@@ -1,0 +1,3 @@
+company_name,logo_url,sector,stage,country,flag_url,investment_date,amount_invested,current_valuation,moic,arr,customers,co_investors,arr_ramp_values
+SignalVue,https://assets.example.com/logos/signalvue.png,Fintech,Series A,Australia,https://flagcdn.com/au.svg,2023-05-12,1500000,9000000,6.0,4.5M,32000,"Aster Capital; Northern Wind","1.2|1.8|2.7"
+HelixGrid,https://assets.example.com/logos/helixgrid.png,Climate Tech,Seed,USA,https://flagcdn.com/us.svg,2022-11-08,750000,3100000,4.1,2.1M,18000,"Pioneer VC; Redwood","0.8|1.4|2.1"
